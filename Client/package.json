@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "build-extension_old": "vite build extension",
-    "build-extension": "vite build --mode extension",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
+    "build-extension_old": "node init && vite build extension",
+    "build-extension": "node init && vite build --mode extension",
     "lint": "eslint .",
     "preview": "vite preview",
     "format": "npx prettier --config ../.prettierrc.json --write ."
